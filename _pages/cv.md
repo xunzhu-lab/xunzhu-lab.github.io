@@ -10,7 +10,6 @@ nav_order: 6
 #xz-cv{--ink:var(--global-theme-color,#155a82);--rule:var(--global-divider-color,#b6bec8);line-height:1.55;overflow-wrap:anywhere;scroll-margin-top:5rem}
 #xz-cv a{color:var(--ink);text-underline-offset:.2em}
 #xz-cv .xz-top{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center;margin-bottom:1rem}
-#xz-cv small{font-size:.8rem;letter-spacing:.09em;text-transform:uppercase}
 #xz-cv h1{font-size:2.4rem;font-weight:400;margin:.2rem 0}
 #xz-cv .xz-pdf{padding:.5rem .9rem;border:1px solid;border-radius:.3rem;text-decoration:none;font-weight:600}
 #xz-cv .xz-pdf:hover{text-decoration:underline}
@@ -39,11 +38,9 @@ nav_order: 6
 </style>
 <article id="xz-cv">
 <div class="xz-top">
-<div><small>Curriculum vitae · {{ bio.updated }}</small><h1>{{ bio.name }}</h1></div>
+<h1>{{ bio.name }}</h1>
 <a class="xz-pdf" href="{{ '/assets/pdf/Xun-Zhu-CV.pdf' | relative_url }}" download>Download CV (PDF) ↓</a>
 </div>
-<p>{{ bio.label }}, Department of Communication · University of Kentucky<br>{{ bio.location }}</p>
-<a href="mailto:{{ bio.email }}">{{ bio.email }}</a> · <a href="{{ bio.orcid }}">ORCID ↗</a>
 <div class="xz-body">
 <nav aria-label="CV sections">
 {% for part in bio.sections %}
