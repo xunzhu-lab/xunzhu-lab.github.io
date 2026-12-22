@@ -1,189 +1,359 @@
 cv:
-  name: Albert Einstein
-  label: Scientist
-  email: einstein@example.com
-  location: Princeton, NJ
-  image: ""
-  summary: A German-born theoretical physicist, widely ranked among the greatest and most influential scientists of all time
-
-  social_networks:
-    - network: X
-      username: AlbertEinstein
-    - network: GitHub
-      username: example
-    - network: LinkedIn
-      username: example
-
-  address:
-    street: 2712 Broadway St
-    city: San Francisco
-    region: California
-    postalCode: CA 94115
-    countryCode: US
-
+  name: Xun Zhu, Ph.D.
+  label: Assistant Professor
+  email: xun.zhu@uky.edu
+  location: 352C Pence Hall, Lexington, KY 40506, United States
+  orcid: https://orcid.org/0000-0003-1000-8324
+  updated: August 2026
   sections:
-    Education:
-      - institution: University of Zurich
-        location: Zurich, Switzerland
-        url: https://www.uzh.ch/
-        area: Physics
-        studyType: PhD
-        start_date: 1900
-        end_date: 1905
-        score: ""
-        courses: "Theory of Relativity"
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - institution: Eidgenössische Technische Hochschule
-        location: Zurich, Switzerland
-        area: Physics
-        studyType: Federal teaching diploma
-        start_date: 1896
-        end_date: 1900
-        highlights:
-          - Description 1.
-          - Description 2.
-
-    Experience:
-      - company: Institute for Advanced Study, Princeton University
-        position: Professor of Theoretical Physics
-        location: Princeton University, NJ
-        start_date: 1933
-        end_date: 1955
-        summary: Teaching at Palmer Physical Laboratory (now 302 Frist Campus Center). While not a professor at Princeton, I associated with the physics professors and continued to give lectures on campus.
-        highlights:
-          - Relativity
-          - Description 2.
-
-      - company: California Institute of Technology
-        position: Visiting Professor
-        location: Pasadena, California, US
-        start_date: 1933
-        end_date: 1933
-        highlights:
-          - Description 1.
-          - Description 2.
-
-      - company: Kaiser Wilhelm Institute for Physics
-        position: Director
-        location: Berlin, Germany
-        start_date: 1917
-        end_date: 1933
-
-      - company: Karl-Ferdinand University
-        position: Professor of Theoretical Physics
-        location: Prague, Czechoslovakia
-        start_date: 1911
-        end_date: 1917
-
-      - company: University of Zurich
-        position: Associate Professor of Theoretical Physics
-        location: Zurich, Switzerland
-        start_date: 1909
-        end_date: 1911
-
-    Volunteer:
-      - company: People's Climate March
-        position: Lead Organizer
-        location: Zurich, Switzerland
-        start_date: 2014-04-01
-        end_date: 2015-07-01
-        summary: Lead organizer for the New York City branch of the People's Climate March, the largest climate march in history.
-        highlights:
-          - "Awarded 'Climate Hero' award by Greenpeace for my efforts organizing the march."
-          - "Men of the year 2014 by Time magazine"
-
-    Awards:
-      - title: Nobel Prize in Physics
-        authors:
-          - "Royal Swedish Academy of Sciences"
-        date: 1921-11-01
-        awarder: Royal Swedish Academy of Sciences
-        url: https://www.nobelprize.org/prizes/physics/1921/einstein/biographical/
-        summary: The Nobel Prizes are five separate prizes that, according to Alfred Nobel's will of 1895, are awarded to 'those who, during the preceding year, have conferred the greatest benefit to humankind.'
-
-      - title: Max Planck Medal
-        authors:
-          - "German Physical Society"
-        date: 2029
-        awarder: German Physical Society
-        summary: Awarded for outstanding scientific achievement
-
-    Publications:
-      - title: Zur Elektrodynamik bewegter Körper
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-06-30
-        url: https://en.wikisource.org/wiki/Translation:On_the_Electrodynamics_of_Moving_Bodies
-        summary: It concerned an interpretation of the Michelson–Morley experiment and the properties of light and time. Special relativity incorporates the principle that the speed of light is the same for all inertial observers regardless of the state of motion of the source.
-
-      - title: Über einen die Erzeugung und Verwandlung des Lichtes betreffenden heuristischen Gesichtspunkt
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1905-03-18
-        url: https://de.wikisource.org/wiki/Über_einen_die_Erzeugung_und_Verwandlung_des_Lichtes_betreffenden_heuristischen_Gesichtspunkt
-        summary: In the second paper, he applied the quantum theory to light to explain the photoelectric effect. In particular, he used the idea of light quanta (photons) to explain experimental results, but stressed the importance of the experimental results. The importance of his work on the photoelectric effect earned him the Nobel Prize in Physics in 1921.
-
-      - title: Die Grundlage der allgemeinen Relativitätstheorie
-        authors:
-          - Albert Einstein
-        publisher: Annalen der Physik
-        releaseDate: 1916-03-20
-        url: https://de.wikisource.org/wiki/Die_Grundlage_der_allgemeinen_Relativitätstheorie
-        summary: The publication of the theory of general relativity made him internationally famous. He was professor of physics at the universities of Zurich (1909–1911) and Prague (1911–1912), before he returned to ETH Zurich (1912–1914).
-
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Languages:
-      - name: German
-        summary: "Native speaker"
-
-      - name: English
-        summary: "Fluent"
-
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
-
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
-
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
-
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
-
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
-
-    References:
-      - name: Professor John Doe
-        icon: fa-solid fa-laptop
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
-
-      - name: Professor Jane Smith
-        icon: fa-solid fa-thumbtack
-        reference: Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam condimentum, diam quis convallis euismod, arcu mi ullamcorper lorem, a vestibulum nunc magna at sem. Sed in risus ac felis varius blandit.
+  - title: Education
+    id: education
+    entries:
+    - '<div class="xz-row"><span>Ph.D.</span><div><strong>Pennsylvania State University, Communication, 2018</strong><br>Dissertation: “The communicative etiology of consensual stereotypes: Integrating common information bias and positive ingroup bias.”<br>Committee: Rachel A. Smith (Chair), Jon NussBaum, Dennis Gouran, Lijiang Shen, Wayne Osgood</div></div>'
+    - '<div class="xz-row"><span>M.A.</span><div><strong>Michigan State University, Communication, 2014</strong><br>Thesis: “Power and stigma: Examining Chinese students’ stigmatized responses to chronic HBV carriers.”<br>Committee: Mary J. Bresnahan (Chair), Kelly Morrison, Wei Peng</div></div>'
+    - '<div class="xz-row"><span>B.A.</span><div><strong>Ocean University of China, English, 2012</strong><br>Honors Thesis: “The meaning extensions of the preposition ‘over’: An extension of the image-schema theory.”<br>Advisor: Binzhang Wu</div></div>'
+  - title: Academic Appointments
+    id: academic-appointments
+    entries:
+    - <div class="xz-row"><span>2023-Present</span><div><strong>Assistant Professor, Communication</strong><br>University of Kentucky</div></div>
+    - <div class="xz-row"><span>2018-2023</span><div><strong>Assistant Professor, Communication</strong><br>University of North Dakota</div></div>
+    - <div class="xz-row"><span>2014-2018</span><div><strong>Graduate Research Assistant, Communication Arts &amp; Sciences, Pennsylvania State University</strong></div></div>
+    - <div class="xz-row"><span>2013-2014</span><div><strong>Graduate Teaching Assistant, Communication</strong><br>Michigan State University</div></div>
+  - title: Research Interests
+    id: research-interests
+    entries:
+    - <p>Intergroup and health communication, stigma, stereotype, opinion leadership, language, social identity, diffusion of innovations</p>
+  - title: Research Publications
+    id: research-publications
+    entries:
+    - <p>H-index = 16 / First Author = 22 / Sole Author = 8</p>
+    - <p><a href="https://bit.ly/47IH8OE">Google Scholar ↗</a></p>
+    - <h3>Peer-Reviewed Journal Articles</h3>
+    - '<p class="xz-ref"><strong>Zhu, X.</strong> (2026). From exposure to creation: Cultivating narrative ownership to reduce stigma. <em>Communication Research</em>. Advance online publication. <a href="https://doi.org/10.1177/00936502261478972">doi:10.1177/00936502261478972</a></p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong> (2026). Storytelling as a bridge: Examining the psychological processes of fictional writing on intergroup understanding. <em>Group Processes &amp; Intergroup Relations.</em> Advance online publication. <a href="https://doi.org/10.1177/13684302261475946">doi:10.1177/13684302261475946</a></p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, Kim, Y., &amp; Chen, H. (2026). The differential effects of counter-stereotypical portrayal of warmth between racial groups: Behavioral and experimental evidence. <em>Communication Research.</em> Advance online publication. <a href="https://doi.org/10.1177/00936502261430969">doi:10.1177/00936502261430969</a></p>'
+    - '<p class="xz-ref">Morrison, K., &amp; <strong>Zhu, X.</strong>, McCornack, S., Deverell, W., Paik, J., &amp; Nelson-Ichido, J. (2026). Mapping the information flow within deceptive messages: A test of the IM propositions of IMT2. <em>Journal of Language and Social Psychology</em>, <em>45</em>(4), 666-684. <a href="https://doi.org/10.1177/0261927X261419847">doi:10.1177/0261927X261419847</a></p>'
+    - '<p class="xz-ref">Kim, Y., Kim, Y.C., &amp; <strong>Zhu, X.</strong> (2025). Revisiting communication infrastructure theory: A meta-analytical approach to understanding the influence of integrated connectedness to a neighborhood storytelling network. <em>Communication Research</em>. Advance online publication. <a href="https://doi.org/10.1177/00936502251403310">doi:10.1177/00936502251403310</a></p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, &amp; Kim, Y. (2025). Mitigating identity threat in health messaging: A social identity complexity perspective. <em>Health Communication</em>, <em>40</em>(4). 608-619. <a href="https://doi.org/10.1080/10410236.2024.2358275">doi:10.1080/10410236.2024.2358275</a></p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong> (2024). Reducing prejudice through narrative writing: The effects of contact type and linguistic authenticity. <em>Journal of Language and Social Psychology</em>, <em>43</em>(5-6), 562-591. <a href="https://doi.org/10.1177/0261927X241291025">doi:10.1177/0261927X241291025</a></p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong> (2024). Racial disparities in medical crowdfunding: The role of sharing disparity and humanizing narratives. <em>Health Communication</em>, <em>39</em>(12), 2850-2861. <a href="https://doi.org/10.1080/10410236.2023.2289765">doi:10.1080/10410236.2023.2289765</a></p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, Carpenter, C. J., Smith, R. A., Myrick, J. G., Martin, M. A., Lennon, R. P., Small, M. L., &amp; Data4Action Research Group (2024). Extending the theory of normative social behavior: Collective norms, opinion leadership, and masking during the COVID-19 pandemic. <em>Health Communication</em>, <em>39</em>(1), 49-61. <a href="https://doi.org/10.1080/10410236.2022.2152964">doi:10.1080/10410236.2022.2152964</a></p>'
+    - '<p class="xz-ref">Lee, J., Kim, Y., &amp; <strong>Zhu, X.</strong> (2024). Liked and shared tweets during the pandemic: The relationship between intrinsic message features and (mis) information engagement. <em>Behaviour</em><em> &amp; Information Technology</em>, <em>43</em>(8), 1596-1613. <a href="https://doi.org/10.1080/0144929X.2023.2222192">doi:10.1080/0144929X.2023.2222192</a></p>'
+    - <p class="xz-ref"><strong>Zhu, X.</strong> (2023). Mapping linguistic shifts during psychological coping with the COVID-19 pandemic. <em>Journal of Language and Social Psychology</em>, <em>42</em>(2), 203–216. <a href="https://doi.org/10.1177/0261927X221116335">doi:10.1177/0261927X221116335</a></p>
+    - <p class="xz-ref">Cruz, S., <strong>Zhu, X.</strong>, Smith, R. A., Dillard, J. P., Shen, L., &amp; Tian, X. (2023). Different politics, different realities? The structure of partisan sensemaking about COVID-19. <em>Negotiation and Conflict Management Research</em>, <em>16</em>(4), 320-343. <a href="https://doi.org/10.34891/dsh4-sc82">doi:10.34891/dsh4-sc82</a></p>
+    - '<p class="xz-ref">Smith, R. A., <strong>Zhu, X.</strong>, Martin, M. A., Myrick, J. G., Lennon, R. P., Small, M. L., Van Scoy, L. J., &amp; Data4Action Research Group. (2023). Longitudinal study of an emerging COVID-19 stigma: Media exposure, danger appraisal, and stress. <em>Stigma and Health, 8</em>(1), 12–20. <a href="https://doi.org/10.1037/sah0000359">doi:10.1037/sah0000359</a></p>'
+    - <p class="xz-ref">Ahajjam, A., Putkonen, J., Pasch, T. J., &amp; <strong>Zhu, X.</strong> (2023). Short-and mid-term forecasting of pan-Arctic sea ice volume using variational mode decomposition and bidirectional long short-term memory. <em>Geosciences</em>, <em>13</em>(12), 370. <a href="https://doi.org/10.3390/geosciences13120370">doi:10.3390/geosciences13120370</a></p>
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, Pasch, T. J., Ahajjam, M. A., &amp; Bergstrom, A. (2022). Environmental monitoring for Arctic resiliency and sustainability: An integrated approach with topic modeling and network analysis. <em>Sustainability</em>, <em>14</em>(24), 16493. <a href="https://doi.org/10.3390/su142416493">doi:10.3390/su142416493</a></p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong> (2022). Proximal language predicts crowdfunding success: Behavioral and experimental evidence. <em>Computers in Human Behavior</em>, <em>131</em>, 107213. <a href="https://doi.org/10.1016/j.chb.2022.107213">doi:10.1016/j.chb.2022.107213</a></p>'
+    - <p class="xz-ref"><strong>Zhu, X.</strong>, Smith, R. A., &amp; Gibbens-Buteau, E. (2022). A meta-analysis of weight stigma and health behaviors. <em>Stigma and Health, 7</em>(1),<em> </em>1–13. <a href="https://doi.org/10.1037/sah0000352">doi:10.1037/sah0000352</a></p>
+    - <p class="xz-ref">Tom, K., <strong>Zhu, X.</strong>, Liu, H. Y., &amp; Weatherly, J. (2022). Validating the two-factor model of the gambling functional assessment – Revised in a mainland Chinese sample. <em>Journal of Gambling Issues</em>. <a href="https://doi.org/10.4309/APNF9098">doi:10.4309/APNF9098</a></p>
+    - '<p class="xz-ref"><strong>Zhu, X.</strong> &amp; Smith, R. A. (2021). Standing out while fitting in: Examining linguistic choices by boundary spanners. <em>Communication Monographs</em>, <em>88</em>(4), 418-439. <a href="https://doi.org/10.1080/03637751.2020.1860243">doi:10.1080/03637751.2020.1860243</a></p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, Pasch, T., &amp; Bergstrom, A. (2020). Understanding the structure of risk belief systems concerning drone delivery: A network analysis. <em>Technology in Society, 62,</em> 101262. <a href="https://doi.org/10.1016/j.techsoc.2020.101262">doi:10.1016/j.techsoc.2020.101262</a></p>'
+    - <p class="xz-ref"><strong>Zhu, X.</strong>, Kim, Y., &amp; Park, H. (2020). Do messages spread widely also diffuse fast? Examining the effects of message characteristics on health information diffusion. <em>Computers in Human Behavior, 103</em>, 37-47. <a href="https://doi.org/10.1016/j.chb.2019.09.006">doi:10.1016/j.chb.2019.09.006</a></p>
+    - '<p class="xz-ref"><strong>Zhu, X.</strong> (2019). Segmenting the public&#x27;s risk beliefs about drone delivery: A belief system approach. T<em>elematics and Informatics, 40</em>, 27-40. <a href="https://doi.org/10.1016/j.tele.2019.05.007">doi:10.1016/j.tele.2019.05.007</a></p>'
+    - <p class="xz-ref">Carpenter, C., <strong>Zhu, X.</strong>, &amp; Smith, R. A. (2019). Do people who identify as popular become popular in a new network? A 9-month longitudinal network analysis. <em>Journal of Social Structure, 20</em>, 1-24. <a href="https://doi.org/10.21307/joss-2019-001">doi:10.21307/joss-2019-001</a></p>
+    - '<p class="xz-ref">Smith, R. A., <strong>Zhu, X.</strong>, &amp; Fink, E. L. (2019). Understanding the effects of stigma messages: Danger appraisal and message judgments. <em>Health Communication, 34</em>, 424-436. <a href="https://doi.org/10.1080/10410236.2017.1405487">doi:10.1080/10410236.2017.1405487</a></p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, Smith, R. A., Parrott, R. L., &amp; Worthington, A. K. (2018). Understanding information sharing about rare diseases: An evaluation of the NIH&#x27;s website on AATD. <em>Journal of Communication in Healthcare, 1</em>1, 128-139. <a href="https://doi.org/10.1080/17538068.2018.1453434">doi:10.1080/17538068.2018.1453434</a></p>'
+    - '<p class="xz-ref">Smith, R. A., Kim, Y., <strong>Zhu, X.</strong>, Sternberg, E., &amp; Thomas, M. (2018). Integrating models of diffusion and behavior to predict innovation adoption: The case of Eave Tubes. <em>Journal of Health Communication, 23</em>(3), 264-271. <a href="https://doi.org/10.1080/10810730.2018.1434259">doi:10.1080/10810730.2018.1434259</a></p>'
+    - <p class="xz-ref">Smith, R. A., Sillars, A., Chestnut, R. &amp; <strong>Zhu, X.</strong> (2018). Investigating married adults’ communal coping with genetic health risk and perceived discrimination. <em>Communication Monographs, 85</em>, 181-202. <a href="https://doi.org/10.1080/03637751.2017.1404618">doi:10.1080/03637751.2017.1404618</a></p>
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, Smith. R. A., &amp; Parrott, R. L (2017). Belonging: The influence of genetic stigma and ingroup cognitions on labeled people’s communication strategies, support networks, and stress. <em>Journal of Applied Communication Research, 45</em>, 179-198. <a href="https://doi.org/10.1080/00909882.2017.1288292">doi:10.1080/00909882.2017.1288292</a></p>'
+    - <p class="xz-ref">Smith, R. A., <strong>Zhu, X.</strong>, Shartle, K., Glick, L., &amp; M’ikanatha, N. M. (2017). Understanding the public’s intentions to purchase and to persuade others to purchase antibiotic-free meat. <em>Health Communication, 32</em>, 945-953. <a href="https://doi.org/10.1080/10410236.2016.1196415">doi:10.1080/10410236.2016.1196415</a></p>
+    - <p class="xz-ref"><strong>Zhu, X.</strong>, &amp; Smith, R. A. (2016). Advancing research on the spread of stigmatizing beliefs with insights from rumor transmission. <em>American Behavioral Scientist, 60</em>, 1342–1361. <a href="https://doi.org/10.1177/0002764216657382">doi:10.1177/0002764216657382</a></p>
+    - '<p class="xz-ref">Xu, X., <strong>Zhu, X.</strong>, &amp; Bresnahan, M. J. (2016). Fighting back: Innercity community responses to nutritional stigma. <em>American Behavioral Scientist, 60</em>, 1306-1321. <a href="https://doi.org/10.1177/0002764216657380">doi:10.1177/0002764216657380</a></p>'
+    - <p class="xz-ref">Bresnahan, M. J., Zhuang, J. &amp; <strong>Zhu, X.</strong> (2016). Why is the vegan line in the dining hall always the shortest? Understanding vegan stigma. <em>Stigma and Health, 1</em>, 3-15, <a href="https://doi.org/10.1037/sah0000011">doi:10.1037/sah0000011</a></p>
+    - '<p class="xz-ref">McCornack, S. A., Morrison, K., Paik, J. E., <strong>Zhu, X.</strong>, &amp; Wisner, A. (2014). Information Manipulation Theory 2 (IMT2): Explicating the cognitive architecture underlying deceptive discourse production. <em>Journal of Language and Social Psychology, 33</em>, 348-377, <a href="https://doi.org/10.1177/0261927X14534656">doi:10.1177/0261927X14534656</a></p>'
+    - <h3>Book Chapters and Encyclopedia Entries</h3>
+    - <p class="xz-ref"><strong>Zhu, X.</strong>, Smith, R. A., Osoro, R. A. (2025). Stigmatizing communication and mental health. In M. Yzer and J. T. Siegel (Eds.), <em>The Handbook of </em><em>Mental Health Communication</em>. Wiley. <a href="https://doi.org/10.1002/9781394179909.ch20">doi:10.1002/9781394179909.ch20</a></p>
+    - <p class="xz-ref"><strong>Zhu, X.</strong> (2022). <em>Diffusion of innovations model.</em> In E. Ho, C. Bylund, J. van Veert, I. B. Nadine (Eds.), <em>The International Encyclopedia of Health Communication</em>. Routledge. <a href="https://doi.org/10.1002/9781119678816.iehc0770">doi:10.1002/9781119678816.iehc0770</a></p>
+    - <p class="xz-ref"><strong>Zhu, X.</strong>, &amp; Smith, R. A. (2021). Stigma, communication, and health. In T. L. Thompson, and N. G. Harrington (Eds.). <em>Routledge Handbook of Health Communication</em> (3rd edition, pp. 77-90). Routledge. <a href="https://doi.org/10.4324/9781003043379">doi:10.4324/9781003043379</a></p>
+    - '<p class="xz-ref">Smith, R. A., Coffman, D. L., &amp; <strong>Zhu, X.</strong> (2018). Investigating an intervention’s causal story: Mediation analysis using a factorial experiment and multiple mediators. In L. M. Collins, and K. C. Kugler (Eds.). <em>Advanced Topics in the Optimization of Behavioral and Biobehavioral Interventions</em><em> </em>(pp. 269-294). Springer. <a href="https://doi.org/10.1007/978-3-319-91776-4">doi:10.1007/978-3-319-91776-4</a></p>'
+    - <p class="xz-ref">Feng, B., <strong>Zhu, X.</strong>, &amp; Zhou, Y. (2018). Advice in cyberspace. In E. L. MacGeorge &amp; L. V. Swol (Eds.), <em>The Oxford Handbook of Advice</em> (pp. 56-78). Oxford University Press. <a href="https://doi.org/10.1093/oxfordhb/9780190630188.001.0001">doi:10.1093/oxfordhb/9780190630188.001.0001</a></p>
+    - <p class="xz-ref"><strong>Zhu, X.</strong>, Brinker, D. L., &amp; MacGeorge, E. M. (2017). Mediated communication. In A. S. Rancer, T.A., Avtgis, &amp; E. L., MacGeorge (Eds.). <em>Contemporary communication theory</em> (2nd ed., pp. 45-89). Kendall Hunt.</p>
+    - '<p class="xz-ref">Smith, R. A., <strong>Zhu, X.</strong>, &amp; Quesnell, M. N. (2016). Stigma and health/risk communication. In J. Nussbaum (Ed.), <em>Oxford research encyclopedia of communication: Health and risk message design and processing</em> (pp. 1-33). Oxford University Press. <a href="https://doi.org/10.1093/acrefore/9780190228613.013.96">doi:10.1093/acrefore/9780190228613.013.96</a></p>'
+  - title: Research under Review
+    id: research-under-review
+    entries:
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, Yzer, M., &amp; Siegel, J. (Under Review). A latent profile analysis of heterogeneity in depression symptoms across four samples: Implications for targeted help-seeking interventions. </p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, Kim, Y., &amp; Jeon, M. (Under Review). When do health discussion networks backfire: The role of message fatigue and risk perceptions. </p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, Yzer, M., &amp; Siegel, J. (Under Review). Differential responses to depression interventions across symptom profiles: Implications for tailoring help-seeking interventions</p>'
+    - '<p class="xz-ref">Ma, R., <strong>Zhu, X.</strong>, &amp; Ma, Z. (RR1). The impact of threatened identity on health behaviors: A systematic review and meta-analysis. </p>'
+    - '<p class="xz-ref">Liao, D., &amp; <strong>Zhu, X.</strong> (initial review). Toward an identity-threat account of outgroup advice: An extension of advice response theory</p>'
+    - '<p class="xz-ref">Scott, A. L., &amp; <strong>Zhu, X.</strong> (initial review). The veteran identity tax: Effects of identity signaling and compassion appeals in online crowdfunding campaigns</p>'
+    - '<p class="xz-ref">Morrison, K., McCornack, S., <strong>Zhu, X.</strong>, &amp; Deverell, W. (Under Review). Predicting when people will deceive: IMT2 and the information manipulation probability curve. </p>'
+  - title: Awards & Honors
+    id: awards-honors
+    entries:
+    - <div class="xz-row"><span>2026</span><div><strong>Top 4 Papers</strong><br>Communication and Military Division, National Communication Association</div></div>
+    - <div class="xz-row"><span>2025</span><div><strong>O’Hair Early Career Faculty Award</strong><br>College of Communication and Information, University of Kentucky</div></div>
+    - <div class="xz-row"><span>2024</span><div><strong>Top 4 Papers</strong><br>Social Cognition Division, National Communication Association</div></div>
+    - <div class="xz-row"><span>2020</span><div><strong>Top 4 Papers</strong><br>Social Cognition Division, National Communication Association</div></div>
+    - <div class="xz-row"><span>2020</span><div><strong>Laura Crowell Dissertation Award</strong><br>Group Communication Division, National Communication Association</div></div>
+    - <div class="xz-row"><span>2019</span><div><strong>Top 3 Papers</strong><br>Intergroup Communication Division, International Communication Association</div></div>
+    - <div class="xz-row"><span>2019</span><div><strong>Most Viewed Article</strong><br>Journal of Social Structure</div></div>
+    - <div class="xz-row"><span>2019</span><div><strong>Early Career Faculty Fellow</strong><br>University of North Dakota</div></div>
+    - <div class="xz-row"><span>2018</span><div><strong>Dissertation Award</strong><br>Department of Communication Arts &amp; Sciences, Penn State University</div></div>
+    - <div class="xz-row"><span>2017</span><div><strong>Carroll C. Arnold Award for Scholarly Excellence</strong><br>Department of Communication Arts &amp; Sciences, Penn State University</div></div>
+    - <div class="xz-row"><span>2016</span><div><strong>Top 4 Student Papers</strong><br>Applied Communication Division, National Communication Association</div></div>
+    - <div class="xz-row"><span>2014</span><div><strong>Best Article Award, 2013-2015</strong><br>Journal of Language and Social Psychology</div></div>
+    - <div class="xz-row"><span>2013</span><div><strong>Top 3 Papers</strong><br>Social Cognition Division, National Communication Association</div></div>
+  - title: Funded Grants
+    id: funded-grants
+    entries:
+    - '<div class="xz-row"><span>2026</span><div><b class="xz-fee">$5,000</b> <strong>Toward Multidimensional Moderators of Health Communication Interventions: The Case of Help-Seeking for Depression</strong><br>Role: PI<br>Funding Agency: College of Communication and Information<br>University of Kentucky</div></div>'
+    - '<div class="xz-row"><span>2026</span><div><b class="xz-fee">$7,500</b> <strong>Narrative Writing as a Communication Intervention: Building Resilience and Disrupting Minority Stress among International Medical Graduates</strong><br>Role: Co-PI (PI: Danni Liao)<br>Funding Agency: CURATE<br>University of Kentucky</div></div>'
+    - '<div class="xz-row"><span>2025</span><div><b class="xz-fee">$2,000</b> <strong>The Role of Identity Threat and Social Identity Complexity in Health Advice: Implications for Communication Between International Medical Graduates and U.S. Patients</strong><br>Role: Co-PI (PI: Danni Liao)<br>Funding Agency: College of Communication and Information<br>University of Kentucky</div></div>'
+    - '<div class="xz-row"><span>2025</span><div><b class="xz-fee">$1,500</b> <strong>Undergraduate Research Fellowship</strong><br>Role: Faculty advisor (Student: Julia Zimmer)<br>Funding Agency: Office of Undergraduate Research<br>University of Kentucky</div></div>'
+    - '<div class="xz-row"><span>2025</span><div><b class="xz-fee">$5,000</b> <strong>The Effects of Fictional Writing on Stigma</strong><br>Role: PI<br>Funding Agency: College of Communication and Information<br>University of Kentucky</div></div>'
+    - '<div class="xz-row"><span>2025</span><div><b class="xz-fee">$2,000</b> <strong>Modeling Sequential Contact for Stigma Reduction: A Longitudinal Experiment</strong><br>Role: PI<br>Funding Agency: College of Communication and Information<br>University of Kentucky</div></div>'
+    - '<div class="xz-row"><span>2024</span><div><b class="xz-fee">$1,500</b> <strong>Undergraduate Research Fellowship</strong><br>Role: Faculty advisor (Student: Hannah E. Mabry)<br>Funding Agency: Office of Undergraduate Research<br>University of Kentucky</div></div>'
+    - '<div class="xz-row"><span>2021-2025</span><div><b class="xz-fee">$4,073,868</b> <strong>Defense Resiliency Platform Against Extreme Cold Weather</strong><br>Role: Senior Personnel (UND PI: Timothy Pasch)<br>Funding Agency: Department of Defense</div></div>'
+    - '<div class="xz-row"><span>2020</span><div><b class="xz-fee">$500</b> <strong>Professional Development Fund</strong><br>Role: PI<br>Funding Agency: University of North Dakota.</div></div>'
+    - '<div class="xz-row"><span>2019</span><div><b class="xz-fee">$5,000</b> <strong>Harnessing the Power of Big Data to Promote Public Understanding of Science in a Complex Information Environment.</strong><br>Role: PI<br>Funding Agency: College of Arts &amp; Sciences<br>University of North Dakota.</div></div>'
+    - '<div class="xz-row"><span>2019</span><div><b class="xz-fee">$4,000</b> <strong>Faculty Success Program</strong><br>Role: Fellow<br>Funding Agency: Teaching Transformation and Development Academy, University of North Dakota</div></div>'
+    - '<div class="xz-row"><span>2017-2018</span><div><b class="xz-fee">$10,226,398</b> <strong>Transition of Eave Tubes from Concept to Implementation and Diffusion.</strong><br>Role: Graduate research assistant (PI: Matt Thomas)<br>Funding Agency: Gates Foundation</div></div>'
+    - '<div class="xz-row"><span>2015-2017</span><div><b class="xz-fee">$275,000</b> <strong>Dyadic Influence in Genomic Medicine: Couples&#x27; Beliefs, Disclosures, &amp; Wellbeing.</strong><br>Role: Graduate research assistant (PI: Rachel Smith)<br>Funding Agency: National Institutes of Health</div></div>'
+    - '<div class="xz-row"><span>2015</span><div><b class="xz-fee">$1,500</b> <strong>Methodological Training Grant on Network Analysis</strong><br>Role: Trainee<br>Funding Agency: Pennsylvania State University</div></div>'
+    - '<div class="xz-row"><span>2013-2014</span><div><b class="xz-fee">$2,500</b> <strong>Examining Stigmatizing Responses to Chronic HBV carriers.</strong><br>Role: PI<br>Funding Agency: Michigan State University</div></div>'
+    - '<div class="xz-row"><span>2013</span><div><b class="xz-fee">$1,500</b> <strong>Food Desert and Nutritional Stigma: A Case Study of Inner-City Lansing, MI</strong><br>Role: Co-PI (PI: Mary Bresnahan)<br>Funding Agency: Michigan State University</div></div>'
+  - title: Submitted Grants
+    id: submitted-grants
+    entries:
+    - '<div class="xz-row"><span>2026</span><div><b class="xz-fee">$20,000 (not funded)</b> <strong>Research Partnership with Communities with Lived Experience of Opioid Use Disorder: Co-Developing Storytelling Protocols to Address Internalized Stigma</strong><br>Role: UK Co-PI (Penn State PI: Rachel A. Smith)<br>Funding Agency: Community-Engaged Research Partnership Development Seed Grant Program<br>Pennsylvania State University</div></div>'
+    - '<div class="xz-row"><span>2025</span><div><b class="xz-fee">$50,000 (not funded)</b> <strong>Empowering Individuals with Opioid Use Disorder: A Comparative Experiment of Storytelling Protocols on Internalized Stigma Reduction</strong><br>Role: PI<br>Funding Agency: Faculty Pilot Grant<br>Substance Use Priority Research Area (SUPRA)<br>University of Kentucky</div></div>'
+  - title: Peer-Reviewed Conference Papers and Presentations
+    id: peer-reviewed-conference-papers-and-presentations
+    entries:
+    - <p>*indicates published counterpart, all competitively reviewed</p>
+    - <p>44 total; 82% with peer-reviewed or under-review equivalents</p>
+    - '<p class="xz-ref">Scott, A. L., &amp; <strong>Zhu, X.</strong> (November 2026). <em>Uncovering the “Veteran Compassion Tax” hidden in medical crowdfunding campaigns: Insights from a collaboration between qualitative and quantitative scholars.</em> Paper to be presented at the annual convention of the National Communication Association, New Orleans, LA. [Top 4 paper award, Communication and Military Division].</p>'
+    - <p class="xz-ref">Ma, R., <strong>Zhu, X.</strong>, &amp; Ma, Z. (November 2026). How does social identity threat impact health behaviors? A systematic review of experimental evidence. Paper to be presented at the annual convention of the National Communication Association, New Orleans, LA.</p>
+    - '<p class="xz-ref">Ma, R., <strong>Zhu, X.</strong>, &amp; Ma, Z. (June 2026). T<em>he impact of threatened identity on health behaviors: A </em><em>meta-analysis</em>. Paper presented at the annual convention of the International Association for Media and Communication Research (IAMCR), University of Galway, Ireland.</p>'
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong> (May 2026). <em>From exposure to creation: Cultivating narrative ownership to reduce stigma.</em> Paper presented at the 19th International Conference on Language and Social Psychology (ICLASP19), University of Arizona, Tucson, AZ, USA.</p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, Yzer, M., &amp; Siegel, J. (April 2026). <em>A latent profile analysis of heterogeneity in depression symptoms across four samples: Implications for targeted help-seeking interventions</em>. Paper presented at the 2026 Kentucky Conference on Health Communication (KCHC2026), Lexington, KY, USA.</p>'
+    - '<p class="xz-ref">Morrison, K., <strong>Zhu, X.</strong>, McCornack, S., &amp; Deverell, W. (April 2026). <em>Multiple intentional streams: Examining the reasons associat</em><em>ed</em><em> with information manipulation</em><em>.</em> Paper presented at the 96th annual convention of the Southern States Communication Association, Birmingham, AL.</p>'
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong>, Kim, Y., &amp; Chen, H. (November 2025). <em>The differential effects of counter-stereotypical language between racial groups: Testing two competing theories.</em> Paper presented at the 111th annual convention of the National Communication Association, Denver, CO.</p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, Kim, Y., &amp; Jeon, M. (November 2025). <em>When do health discussion networks backfire: The role of message fatigue and risk perceptions.</em> Paper presented at the 111th annual convention of the National Communication Association, Denver, CO.</p>'
+    - '<p class="xz-ref">*Morrison, K., <strong>Zhu, X.</strong>, McCornack, S., &amp; Deverell, W. (November 2025). <em>Mapping the information flow within deceptive messages: A test of the IM propositions of IMT2.</em> Paper presented at the 111th annual convention of the National Communication Association, Denver, CO.</p>'
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong> (November 2024). <em>Storytelling as a bridge: Examining the effects of narrative writing on intergroup understanding</em>. Paper presented at the 110th annual convention of the National Communication Association, New Orleans, LA. </p>'
+    - '<p class="xz-ref">*Kim, Y., Kim, Y. C., &amp; <strong>Zhu, X.</strong> (November 2024). <em>Revisiting Communication Infrastructure Theory: A meta-analytical approach to understanding the influence of integrated connectedness to a neighborhood storytelling network</em>. Paper presented at the 110th annual convention of the National Communication Association, New Orleans, LA. </p>'
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong>, &amp; Kim, Y. (November 2024). <em>Mitigating identity threat in health messaging: A </em><em>s</em><em>ocial </em><em>i</em><em>dentity </em><em>c</em><em>omplexity </em><em>p</em><em>erspective</em>. Paper presented at the 110th annual convention of the National Communication Association, New Orleans, LA. </p>'
+    - '<p class="xz-ref">Morrison, K., McCornack, S., Deverell, W., &amp; <strong>Zhu, X.</strong> (November 2024). <em>Predicting when people will deceive: IMT2 and the Information Manipulation Probability Curve</em>. Paper presented at the 110th annual convention of the National Communication Association, New Orleans, LA. [Top 4 paper award, Communication and Social Cognition Division].</p>'
+    - <p class="xz-ref">*<strong>Zhu, X.</strong>, Kim, Y., &amp; Chen, H. (June 2024). <em>The differential effects of counter-stereotypical language between racial groups. </em>Paper presented at the 18th International Conference on Language and Social Psychology (ICLASP18). Tallinn, Estonia. </p>
+    - '<p class="xz-ref"><strong>Zhu, X.</strong> &amp; Zhuang, J. (April 2024). <em>The </em><em>effects of message and community characteristics on medical crowdfunding inequality</em><em>: A </em><em>multilevel investigation</em>. Paper presented at the 2024 Kentucky Conference on Health Communication (KCHC24). Lexington, KY. </p>'
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong> (November 2023). Racial disparities in medical crowdfunding: The role of sharing disparity and humanizing narratives. Paper presented at the 109th annual convention of the National Communication Association, National Harbor, MD</p>'
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong>, Carpenter, C. J., Smith, R. A., Myrick, J. G., Martin, M. A., Lennon, R. P., Small, M. L., &amp; Data4Action Research Group (November 2022). <em>Extending the theory of normative social behavior: Collective norms, opinion leadership, and masking during the COVID-19 pandemic.</em> Paper presented at the 108th annual convention of the National Communication Association, New Orleans, LA.</p>'
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong> (November 2022). <em>Proximal language predicts crowdfunding success: Behavioral and experimental evidence.</em> Paper presented at the 108th annual convention of the National Communication Association, New Orleans, LA.</p>'
+    - <p class="xz-ref">*<strong>Zhu, X.</strong> (November 2022). <em>Mapping linguistic shifts during psychological coping with the COVID-19 pandemic.</em> Paper presented at the 108th annual convention of the National Communication Association, New Orleans, LA.</p>
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong>, Smith, R. A., &amp; Gibbens-Buteau, E. (May 2022). <em>Interrogating stigmatization as a health promotion strategy: A meta-analysis of weight stigma and health behaviors</em>. Paper presented at the 72nd annual meeting of the International Communication Association, Paris, France.</p>'
+    - <p class="xz-ref">*Cruz, S., <strong>Zhu, X.</strong>, Smith, R. A., Shen, L. J., Tian, X., &amp; Dillard, J. P. (May 2022). <em>Different politics, different realities? The structure of partisan sensemaking about COVID-19</em>. Paper presented at the 72nd annual meeting of the International Communication Association, Paris, France.</p>
+    - '<p class="xz-ref">*Lee, J., Kim, Y., <strong>Zhu, X.</strong> (May 2022). Liked and shared tweets during the COVID-19 pandemic: An examination of intrinsic message features, misinformation, and corrective information on information diffusion. Paper presented at the 72nd annual meeting of the International Communication Association, Paris, France.</p>'
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong>, Pasch, T., &amp; Bergstrom, A. (May 2021). <em>Understanding the structure of risk belief </em><em>systems concerning drone delivery: A network analysis</em>. Paper presented at the 71st annual meeting of the International Communication Association, Virtual Conference.</p>'
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong>, Zhuang, J., &amp; Wenzel, Z. (May 2021). <em>Mobilizing well-connected users to diffuse health information widely and fast: A message externality perspective.</em> Paper presented at the 71st annual meeting of the International Communication Association, Virtual Conference.</p>'
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong>, &amp; Smith, R. A. (November 2020). <em>Standing out while fitting in: Examining linguistic choices by innovators.</em> Paper presented at the 106th annual meeting of the National Communication Association, Indianapolis, IN. [Top 4 paper award, Communication and Social Cognition Division].</p>'
+    - <p class="xz-ref">Morrison, K., McCornack, S. A., Deverell, W. T., <strong>Zhu, X.</strong>, &amp; Temple, S. (November 2020). <em>Where have all the liars gone? Examining situational complexity and the inclusion of false information within discourse.</em> Paper presented at the 106th annual meeting of the National Communication Association, Indianapolis, IN.</p>
+    - <p class="xz-ref">*<strong>Zhu, X.</strong>, Kim, Y., &amp; Park, H. (April 2020). <em>Do messages spread widely also diffuse fast? Examining the effects of message characteristics on health information diffusion. </em>Paper presented at the annual meeting of the Central States Communication Association, Chicago, IL.</p>
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, &amp; Smith, R. A. (May 2019). <em>The communicative etiology of consensual stereotypes: A two-step model</em>. Paper presented at the annual meeting of the International Communication Association, Washington, D.C. [Top 3 paper award, Intergroup Communication Division].</p>'
+    - <p class="xz-ref">*Smith, R. A., Kim, Y., <strong>Zhu, X.</strong>, Doudou, D. T., Sternberg, E., &amp; Thomas, M. (May 2018). <em>Integrating models of diffusion and behavior to predict innovation adoption, maintenance, and social diffusion</em>. Paper presented at the meeting of the International Communication Association, Prague, CZ.</p>
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong>, &amp; Kim, Y. (April 2018). <em>Sharing widely or spreading fast: How linguistic and content characteristics affect health message diffusion</em>. Paper presented at the Kentucky Conference on Health Communication, Lexington.</p>'
+    - <p class="xz-ref">*Carpenter, C., <strong>Zhu, X.</strong>, &amp; Smith, R. A. (May 2017). <em>Do people who identify as popular become popular in a new network? A 9-month longitudinal network analysis.</em> Paper presented at the annual meeting of the International Communication Association, San Diego, CA.</p>
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong> &amp; Worthington, A. K. (November 2016). <em>Users’ evaluations of health information websites and the impact of message features and genetic determinism on information diffusion: Insights into the sharing of science</em>. Paper presented at the annual meeting of the National Communication Association, Philadelphia, PA. [Top 4 student paper award, Applied Communication Division].</p>'
+    - <p class="xz-ref">*Smith, R. A., Parrott, R. L., &amp; <strong>Zhu, X.</strong> (November 2016). <em>Asymmetries in the influence of discrimination and spirituality on spouses’ communication and stress related to genetic health.</em> Paper presented at the annual meeting of the National Communication Association, Philadelphia, PA.</p>
+    - '<p class="xz-ref">*Smith, R. A., <strong>Zhu, X.</strong>, &amp; Fink, E. L. (November 2016). <em>Investigating the qualities of share-worthy messages: The case of stigma appeals</em>. Paper presented at the annual meeting of the National Communication Association, Philadelphia, PA.</p>'
+    - '<p class="xz-ref">*Smith, R. A. &amp; <strong>Zhu, X.</strong> (June 2016). <em>The diffusion of Eave Tubes: A randomized trial in six villages in Cote d’Ivoire</em>. Presentation at the stakeholder workshop “Transition of Eave Tubes from Concept to Implementation” funded by Bill &amp; Melinda Gates Foundation, Amsterdam, NL.  </p>'
+    - '<p class="xz-ref">Smith, R. A. &amp; <strong>Zhu, X.</strong> (April 2016). <em>Dangerousness of infected people and severity of infection: Causes, consequences, and implications for health messaging</em>. Paper presented at the Kentucky Conference on Health Communication, Lexington.</p>'
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong>, Smith. R. A., &amp; Parrott, R. L. (April 2016). <em>Belonging: The influence of genetic stigma and ingroup cognitions on labeled people’s communication strategies, support networks, and stress</em>. Poster presented at the Kentucky Conference on Health Communication, Lexington.</p>'
+    - '<p class="xz-ref">*<strong>Zhu, X.</strong> &amp; Smith, R. A. (November 2015). <em>Dissemination and network circulation: Understanding how stigma messages become normative</em>. Presentation at the annual meeting of the National Communication Association, Las Vegas, NV.</p>'
+    - <p class="xz-ref">Smith, R. A., <strong>Zhu, X.</strong>, &amp; Quesnell, M. (November 2015). E<em>xperimentally testing the model of stigma communication with news releases about novel causes for cancer</em>. Paper presented at the annual meeting of the National Communication Association, Las Vegas, NV.</p>
+    - <p class="xz-ref">*Smith, R. A., <strong>Zhu, X.</strong>, Shartle, K., Glick, L., &amp; M’ikanatha, N. (November 2015). <em>Understanding the public’s intention to purchase and to persuade others to purchase antibiotic-free meat</em>. Paper presented at the annual meeting of the National Communication Association, Las Vegas, NV.</p>
+    - '<p class="xz-ref">*McCornack, S. A., Morrison, K., <strong>Zhu, X.</strong>, Paik, J. E., &amp; Wisner, A. (November 2014). <em>Predicting When People Will Lie: Information Manipulation Theory 2 and the McCornack Falsification Probability Curve</em>. Paper presented at the annual meeting of the National Communication Association, Chicago. [Top 3 paper award, Communication and Social Cognition Division]</p>'
+    - <p class="xz-ref">*Bresnahan, M. J., &amp; <strong>Zhu, X.</strong> (November 2014). <em>Why is the vegan line in the dining hall always the shortest? Understanding vegan stigma</em>. Paper presented at the annual meeting of the National Communication Association, Chicago.</p>
+    - <p class="xz-ref">McCornack, S. A., Paik, J. E., Wisner, A., &amp; <strong>Zhu, X.</strong> (October 2013). <em>Examining the attitudes, perceptions, and discrimination experiences of the Michigan LGBTQ community</em>. Paper presented at the annual meeting of the International Association for Relationship Research (IARR), Louisville, Kentucky.</p>
+    - '<p class="xz-ref">*McCornack, S. A., Morrison, K., Paik, J. E., Wisner, A., &amp; <strong>Zhu, X.</strong> (July 2013). <em>Information Manipulation Theory 2: Explicating the Cognitive Architecture underlying Deceptive Discourse Production</em>. Paper presented at CogSci 2013, Humboldt University, Berlin, Germany. Hosted by Computational Social Cognition, Institute of High Performance Computing, Agency for Science, Technology, and Research, Singapore.</p>'
+  - title: Invited Presentations
+    id: invited-presentations
+    entries:
+    - <p class="xz-ref"><strong>Zhu, X.</strong> (April, 2026). <em>The First Decade, the Next Decade</em>. Invited panel at the Department of Communication Arts and Sciences, Pennsylvania State University. </p>
+    - <p class="xz-ref"><strong>Zhu, X.</strong> (March, 2025). <em>Stigmatizing communication and mental health</em>. Invited talk at Mental Health Mass Communication symposium in Minneapolis, University of Minnesota. </p>
+    - '<p class="xz-ref"><strong>Zhu, X.</strong> (October 2019). <em>Transitioning from graduate student to assistant professor: Opportunities and challenges</em>. Invited panel discussion at College of Education &amp; Human Development, University of North Dakota</p>'
+    - <p class="xz-ref"><strong>Zhu, X.</strong> (September 2019). <em>Modeling and predicting the structural dynamics of public opinions about drone delivery.</em> Invited talk at Life Under Drones symposium, Pacific Lutheran University</p>
+    - '<p class="xz-ref"><strong>Zhu, X.</strong> (December 2018). <em>Responding in real-time: A simulation approach to risk and crisis communication</em>. Invited talk at Honor Students workshop, University of North Dakota</p>'
+    - '<p class="xz-ref"><strong>Zhu, X.</strong>, &amp; Pasch, T. J. (October 2018). <em>Data visualization with the Microsoft </em><em>Hololens</em><em>: An exploration of VR-enhanced three-dimensional network analysis.</em> Invited talk at Research, Development, and Technology conference at Missouri University of Science and Technology</p>'
+    - <p class="xz-ref"><strong>Zhu, X.</strong> (June 2017). <em>Health information diffusion on social media</em>. Invited presentation at Theorizing Communication in a Digitally Networked Age symposium, Penn State University</p>
+  - title: Advising
+    id: advising
+    entries:
+    - <h3>University of Kentucky</h3>
+    - <h4>Doctoral committee chair</h4>
+    - '<p>2024-2026: Marian Jaitto-Jeffrey (co-chair with Nancy Harrington)</p>'
+    - <h4>Doctoral committee member</h4>
+    - '<p>2024-present: Savannah Grace Tucker (Chair: Jennifer Scarduzio)</p>'
+    - '<p>2023-2026: Ray Celeste Tanner (Chair: Derek Lane)</p>'
+    - '<p>2026-present: Akua Annan (Chair: Donald Helme)</p>'
+    - <h4>MA committee member</h4>
+    - '<p>2024-2026: Benjamin H. Grissom</p>'
+    - <h3>University of North Dakota</h3>
+    - <h4>Doctoral committee member</h4>
+    - '<p>2021-2024: Nadia Kyeremeh (Postdoctoral Teaching Associate, Northeastern University)</p>'
+    - '<p>2020-2022: Toyosi Olola (Product Manager, Peoplecycle)</p>'
+    - '<p>2019-2023: Emily Gibbens (Assistant Professor, University of North Dakota)</p>'
+    - '<p>2018-2020: Abdullah Bajaber (Associate Professor, King AbdulAziz University)</p>'
+    - <h4>MA committee member</h4>
+    - '<p>2021-2023: Allyson Marie Bento (Digital content producer, WMBF)</p>'
+    - '<p>2021-2023: Chrys Folden (Ph.D. student in Higher Education, University of North Dakota)</p>'
+    - '<p>2018-2019: Haseon Park (Assistant Professor, University of Minnesota)</p>'
+    - <h3>University of Kentucky</h3>
+    - <h4>Supervisor of independent study</h4>
+    - <p><em>Graduate Students</em></p>
+    - '<p>2026: R. Thomas Collins, MD (Pediatrics)</p>'
+    - '<p>2024: Savannah Tucker (Communication)</p>'
+    - <p><em>Undergraduate Students</em></p>
+    - '<p>2025-2026: Julia Zimmer (Communication/English)</p>'
+    - <p>*Recipient of CI Undergraduate Research Fellowship Award</p>
+    - '<p>2024: Hannah E. Mabry (Communication)</p>'
+    - <p>*Recipient of CI Undergraduate Research Fellowship Award</p>
+    - <h3>University of North Dakota</h3>
+    - <h4>Supervisor of independent study</h4>
+    - <p><em>Graduate Students</em></p>
+    - '<p>2021: Emily Gibbens-Buteau (Communication)</p>'
+    - '<p>2019: Sooyong Kim (Public Health)</p>'
+    - <p><em>Undergraduate Students</em></p>
+    - '<p>2021: Josie Markusen (Public Health, Communication)</p>'
+    - '<p>2021: Brooke Kruger (Communication)</p>'
+    - '<p>2020: Kienan Walter (Communication)</p>'
+    - '<p>2020: Bill Hurley (Communication, Marketing)</p>'
+    - '<p>2020: Katelyn Stalboerger (Communication, Business Administration)</p>'
+    - '<p>2020: Kaeda Amano (Communication)</p>'
+    - '<p>2019: Zachary Wenzel (Chemistry, Computer Science)</p>'
+  - title: Teaching
+    id: teaching
+    entries:
+    - <h3>Instructor of Record</h3>
+    - <h4>University of Kentucky</h4>
+    - <p>COM482 – Studies in Persuasion</p>
+    - <p>COM535 – Risk and Crisis Communication</p>
+    - <p>CI721 – Risk Communication (Graduate)</p>
+    - <h4>University of North Dakota</h4>
+    - <p>COMM313 - Persuasion</p>
+    - <p>COMM352 - Writing for Public Relations</p>
+    - <p>COMM401 - Organizational Communication</p>
+    - <p>COMM404 - Advertising &amp; Society</p>
+    - <p>COMM451 - Risk &amp; Crisis Communication</p>
+    - <p>COMM499 - Social Media Analytics</p>
+    - <p>COMM505 - Quantitative Research Methods in Communication (Graduate)</p>
+    - <p>COMM523 - Social Network Analysis &amp; Visualization (Graduate)</p>
+    - <p>COMM524 - Language and Text Mining (Graduate)</p>
+    - <p>COMM530 - Communication, Society, &amp; Diversity (Graduate)</p>
+    - <p>COMM591 - Individual Readings and Research (Graduate)</p>
+    - <h4>Pennsylvania State University</h4>
+    - '<p>CAS100A - Effective Speech: Public Speaking</p>'
+    - '<p>CAS100B - Effective Speech: Group Communication</p>'
+    - <p>CAS302 - Social Influence</p>
+    - <h3>Teaching Assistant</h3>
+    - <h4>Pennsylvania State University</h4>
+    - <p>CAS202 - Communication Theory</p>
+    - <h4>Michigan State University</h4>
+    - <p>COM225 – An Introduction to Interpersonal Communication</p>
+    - <h3>Guest lectures</h3>
+    - <h4>University of Kentucky</h4>
+    - '<p>CI651: Communication Theory (Graduate), Fall 2025</p>'
+    - '<p>CI780: Cultural Consideration in Health Communication, Spring 2026</p>'
+  - title: Pedagogy Development
+    id: pedagogy-development
+    entries:
+    - <h3>University of Kentucky</h3>
+    - <p>Understand generative AI in classroom (GenAI in 2024 by CELT, UKY)</p>
+    - <h3>University of North Dakota</h3>
+    - <p>Strategies to Improve Students’ Study Skills (Book study by Dr. Saundra McGuire)</p>
+    - <p>Rethinking Diversity in Higher Education (Book study by Dr. Daryl Smith)</p>
+    - <p>HyFlex Course Design (led by Dr. Brian Beatty)</p>
+    - '<p>Diversity’s Promise for Higher Education: Making It Work (led by Karen C. Simms)</p>'
+    - <p>Universal Design for Learning in Higher Education (led by Dr. Thomas Tobin)</p>
+    - <p>Small Teaching (Book study by Dr. James Lang)</p>
+    - <p>New Academic Technologies Tied to Pedagogy</p>
+    - <p>Inclusivity in the Classroom</p>
+    - <p>Best Practices in Online Teaching</p>
+    - <p>Developing Effective Assignments</p>
+    - <h3>Pennsylvania State University</h3>
+    - <p>Handling Challenging Situations in the Classroom</p>
+    - <p>Item Writing and Assessment</p>
+    - <p>Tips for International Teaching Assistant</p>
+    - <p>Motivating and Engaging Students</p>
+    - <p>Teaching So All Your Students Are Included</p>
+    - <p>Engaging in Difficult Conversations</p>
+    - <h3>Michigan State University</h3>
+    - <p>Introduction to college teaching (1-credit graduate seminar)</p>
+  - title: Service
+    id: service
+    entries:
+    - <h3>Department, College, &amp; University</h3>
+    - <h4>University of Kentucky</h4>
+    - <h4>University service</h4>
+    - '<p>2025-present: Non-Medical IRB Board Member</p>'
+    - <h4>Department service</h4>
+    - '<p>2024-2026: Student success committee</p>'
+    - '<p>2024: Search committee (Sports communication, assistant professor, Fall 2024)</p>'
+    - '<p>2023-2024: Strategic planning committee</p>'
+    - <h4>University of North Dakota</h4>
+    - <h4>Department service</h4>
+    - '<p>2020-2023: SONA Research participant pool coordinator</p>'
+    - '<p>2018-2023: Member, Graduate Affairs Committee</p>'
+    - '<p>2022: Coordinator of online MA in human-machine interface</p>'
+    - '<p>2021: Search committee (Teaching assistant professor)</p>'
+    - '<p>2019-2021: Faculty judge, Graduate Research Achievement Day</p>'
+    - '<p>2020-2021: Panelist, Alick Clark mentoring program</p>'
+    - '<p>2019-2020: Member, Scholarship &amp; award committee</p>'
+    - '<p>2018-2020: Participant, Alice Clark mentoring program</p>'
+    - '<p>2018-2019: Participant, Communication Appreciation Day</p>'
+    - '<p>2018: Faculty advisor, Honor students for a day</p>'
+    - <h4>Pennsylvania State University</h4>
+    - <h4>Department service</h4>
+    - '<p>2017: Graduate representative, Faculty search committee</p>'
+    - '<p>2017: Panelist, New graduate orientation week</p>'
+    - '<p>2016: Volunteer, CAS undergraduate open house</p>'
+    - '<p>2016: Panelist, Graduate welcome week</p>'
+    - '<p>2015: Facilitator, Health communication brown bag seminar</p>'
+    - <h3>Discipline</h3>
+    - <h4>Editorial Board Member</h4>
+    - '<p>2021-present: Communication Methods and Measures</p>'
+    - <h4>Academic Conference Planning</h4>
+    - '<p>Co-planner: Kentucky Conference on Health Communication 2026</p>'
+    - <h4>Ad-Hoc Policy Whitepaper Reviewer</h4>
+    - <p>National Academy of Sciences</p>
+    - <h4>Professional Association</h4>
+    - '<p>2026-present: Regional representative (North America), International Association of Language and Social Psychology</p>'
+    - <h4>External Dissertation Reviewer</h4>
+    - '<p>Sabrina Menezes, Claremont Graduate University (Chair: Jason Siegel)</p>'
+    - <h4>Ad-Hoc Journal Manuscript Reviewer</h4>
+    - '<p>British Medical Journal: Medical Humanities</p>'
+    - '<p>British Medical Journal: Public Health</p>'
+    - <p>Communication Monographs</p>
+    - <p>Communication Methods and Measures</p>
+    - <p>Communication Reports</p>
+    - <p>Communication Research</p>
+    - <p>Communication Research Reports</p>
+    - <p>Computers in Human Behavior</p>
+    - <p>Drones</p>
+    - <p>Health Communication</p>
+    - <p>Human Communication Research</p>
+    - <p>Internet Research</p>
+    - <p>Mass Media and Society</p>
+    - <p>Journal of Applied Communication Research</p>
+    - <p>Journal of Communication</p>
+    - <p>Journal of Health Communication</p>
+    - <p>Journal of Communication in Healthcare</p>
+    - <p>Journal of Language and Social Psychology</p>
+    - <p>Journalism &amp; Mass Communication Quarterly</p>
+    - <p>Technology in Society</p>
+    - <p>Telematics &amp; Informatics</p>
+    - <p>The Information Society</p>
+    - <p>Online Information Review</p>
+    - <p>PLoS One</p>
+    - <p>Prevention Science</p>
+    - <p>Sociological Perspective</p>
+    - <p>Stigma &amp; Health</p>
+    - <h4>Conference Papers Reviewer</h4>
+    - '<p>International Communication Association: Health Comm. Intergroup Comm. Information Sys.</p>'
+    - '<p>National Communication Association: Health Comm. Comm. &amp; Social Cognition</p>'
+    - <p>Kentucky Conference on Health Communication</p>
+    - '<p>American Public Health Association: Public Health Education and Health Promotion</p>'
+    - <p>International Association of Language and Social Psychology</p>
