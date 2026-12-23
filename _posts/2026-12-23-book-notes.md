@@ -1,6 +1,6 @@
 ---
 layout: default
-published: false # Change to true when ready to publish
+published: true # Change to true when ready to publish
 title: "Book title"
 shelf: book
 byline: "Author · Year"
