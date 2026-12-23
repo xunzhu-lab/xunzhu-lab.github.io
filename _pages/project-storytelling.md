@@ -37,7 +37,7 @@ html[data-theme="dark"] .xr .blue{--tone:#73d8cd}
 @media(prefers-reduced-motion:reduce){.xr .tile{transition:none}.xr .tile:hover{transform:none}}
 </style>
 
-{% include xun-style.html %}
+<link rel="stylesheet" href="{{ '/assets/css/xun-style.css' | relative_url }}">
 
 <div class="xr"><article class="story pink">
 <a class="back" href="{{ '/projects/' | relative_url }}">← All projects</a>

@@ -37,7 +37,7 @@ nav_order: 6
 @media print{#xz-cv nav,#xz-cv .xz-back,#xz-cv .xz-pdf{display:none}#xz-cv p,#xz-cv .xz-row{break-inside:avoid}}
 </style>
 
-{% include xun-style.html %}
+<link rel="stylesheet" href="{{ '/assets/css/xun-style.css' | relative_url }}">
 <article id="xz-cv">
 <div class="xz-top">
 <h1>{{ bio.name }}</h1>

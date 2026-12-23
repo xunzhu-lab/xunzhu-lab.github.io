@@ -26,7 +26,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-{% include xun-style.html %}
+<link rel="stylesheet" href="{{ '/assets/css/xun-style.css' | relative_url }}">
 
 I study how communication creates the beliefs that groups come to share—and how those shared beliefs influence behavior, well-being, and intergroup relations. My research is grounded in the idea that societies are structured not only by formal institutions such as laws and policies, but also by collectively held understandings about people, groups, and their relationships. I seek to explain how these shared beliefs emerge, how people respond to them, and how communication can reinforce or transform them. 
 

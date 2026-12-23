@@ -42,7 +42,7 @@ html[data-theme="dark"] #research-map{--rose:#ff99cb;--sea:#72e2cf;--iris:#bcb6f
 @media print{#research-map .diagram{display:none}#research-map .explorer{display:block}#research-map .tile[hidden]{display:block!important}}
 </style>
 
-{% include xun-style.html %}
+<link rel="stylesheet" href="{{ '/assets/css/xun-style.css' | relative_url }}">
 
 <div class="xr" id="research-map"><h1>projects</h1><p class="intro">My research lies at the intersection of <strong>prejudice</strong>, <strong>language</strong>, and <strong>networks</strong>. I study how language shapes our beliefs about other groups, how those beliefs spread through communication networks, and how they connect to one another in cognitive networks. I also examine how communication can change these shared beliefs.</p>
 <div class="explorer">
