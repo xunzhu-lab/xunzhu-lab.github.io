@@ -1,6 +1,6 @@
 ---
 layout: default
-published: false # Change to true when ready to publish
+published: true # Change to true when ready to publish
 title: "Paper title"
 shelf: paper
 byline: "Authors · Journal · Year"
