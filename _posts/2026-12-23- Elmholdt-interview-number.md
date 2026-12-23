@@ -3,9 +3,9 @@ layout: default
 published: true # Change to true when ready to publish
 title: "An Examination of Interview Numbers and Sampling Moves in Qualitative Research"
 shelf: paper
-byline: "Authors · Journal · Year"
+byline: " Elmholdt · Organizational Research Methods · 2026"
 description: "How Many Interviews Do I Need?"
-thumbnail: "" # Optional. Example: "/assets/img/Elmholdt-interview-number.png"
+thumbnail: "/assets/img/Elmholdt-interview-number.png" # Optional
 action: "Read notes"
 ---
 
