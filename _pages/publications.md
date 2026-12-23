@@ -31,6 +31,8 @@ nav_order: 3
 @media print{#zhu-pubs .zp-filters,#zhu-pubs .zp-summary,#zhu-pubs .zp-actions{display:none}#zhu-pubs h2{position:static}}
 </style>
 
+{% include xun-style.html %}
+
 <div id="zhu-pubs">
 <div class="zp-filters" hidden>
 <input type="search" aria-label="Search publications" placeholder="Search by title, author, or journal">

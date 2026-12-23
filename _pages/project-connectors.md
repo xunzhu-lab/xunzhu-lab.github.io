@@ -37,6 +37,8 @@ html[data-theme="dark"] .xr .blue{--tone:#73d8cd}
 @media(prefers-reduced-motion:reduce){.xr .tile{transition:none}.xr .tile:hover{transform:none}}
 </style>
 
+{% include xun-style.html %}
+
 <div class="xr"><article class="story blue">
 <a class="back" href="{{ '/projects/' | relative_url }}">← All projects</a>
 <h1>Opinion leaders and belief networks</h1>

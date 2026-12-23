@@ -42,6 +42,8 @@ html[data-theme="dark"] #research-map{--rose:#ff99cb;--sea:#72e2cf;--iris:#bcb6f
 @media print{#research-map .diagram{display:none}#research-map .explorer{display:block}#research-map .tile[hidden]{display:block!important}}
 </style>
 
+{% include xun-style.html %}
+
 <div class="xr" id="research-map"><h1>projects</h1><p class="intro">My research lies at the intersection of <strong>prejudice</strong>, <strong>language</strong>, and <strong>networks</strong>. I study how language shapes our beliefs about other groups, how those beliefs spread through communication networks, and how they connect to one another in cognitive networks. I also examine how communication can change these shared beliefs.</p>
 <div class="explorer">
 <div class="diagram" hidden>
@@ -64,22 +66,18 @@ html[data-theme="dark"] #research-map{--rose:#ff99cb;--sea:#72e2cf;--iris:#bcb6f
 <div>
 <div id="project-list" class="stack" aria-live="polite" aria-atomic="true">
 <a class="tile" data-group="stigma" id="storytelling" href="{{ '/projects/storytelling/' | relative_url }}">
-<div class="cap"><svg width="46" height="33" viewBox="0 0 46 33" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4Q14 2 23 8Q33 2 43 4V26Q33 24 23 30Q14 24 3 26Z M23 8V30 M8 10l10 2M8 15l10 2M28 12l10-2M28 17l10-2"/></svg><span aria-hidden="true">→</span></div>
 <h2>Storytelling and prejudice reduction</h2>
 <p>What changes for the person who writes the story?</p>
 </a>
 <a class="tile" data-group="stigma" id="stigma" href="{{ '/projects/stigma/' | relative_url }}">
-<div class="cap"><svg width="46" height="33" viewBox="0 0 46 33" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3v26M14 29h18M6 9l34-3M10 9l-7 12q7 8 14 0L10 9M36 7l-7 12q7 8 14 0L36 7M3 21h14M29 19h14"/></svg><span aria-hidden="true">→</span></div>
 <h2>Stigma, health behavior, and equity</h2>
 <p>How does stigma shape health behavior, and who benefits when we challenge it?</p>
 </a>
 <a class="tile" data-group="language" id="language" href="{{ '/projects/language/' | relative_url }}">
-<div class="cap"><svg width="46" height="33" viewBox="0 0 46 33" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M2 16h4m3-5v10m5-16v22m5-18v14m5-10v6m6-11q8 8 0 16m6-21q13 13 0 26"/></svg><span aria-hidden="true">→</span></div>
 <h2>Language, coping, and social influence</h2>
 <p>What do our words reveal about how we cope, and how do they shape others’ responses?</p>
 </a>
 <a class="tile" data-group="networks" id="connectors" href="{{ '/projects/connectors/' | relative_url }}">
-<div class="cap"><svg width="46" height="33" viewBox="0 0 46 33" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l5 19 12-9L6 6M40 6l-5 19-12-9L40 6"/><circle cx="6" cy="6" r="2.6" fill="currentColor"/><circle cx="11" cy="25" r="2.6" fill="currentColor"/><circle cx="23" cy="16" r="2.6" fill="currentColor"/><circle cx="40" cy="6" r="2.6" fill="currentColor"/><circle cx="35" cy="25" r="2.6" fill="currentColor"/></svg><span aria-hidden="true">→</span></div>
 <h2>Opinion leaders and belief networks</h2>
 <p>How do people connect groups, and how do beliefs connect attitudes?</p>
 </a>

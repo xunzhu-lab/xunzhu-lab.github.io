@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: 'University of Kentucky · Department of Communication · <a href="mailto:xun.zhu@uky.edu">xun.zhu@uky.edu</a> · (859) 257-3467'
+subtitle: 'University of Kentucky · Department of Communication<br><a href="mailto:xun.zhu@uky.edu">xun.zhu@uky.edu</a> · (859) 257-3467'
 
 profile:
   align: right
@@ -25,6 +25,8 @@ latest_posts:
   scrollable: false # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
+
+{% include xun-style.html %}
 
 I study how communication creates the beliefs that groups come to share—and how those shared beliefs influence behavior, well-being, and intergroup relations. My research is grounded in the idea that societies are structured not only by formal institutions such as laws and policies, but also by collectively held understandings about people, groups, and their relationships. I seek to explain how these shared beliefs emerge, how people respond to them, and how communication can reinforce or transform them. 
 
